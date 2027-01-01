@@ -1,4 +1,4 @@
-// Last updated: 1/1/2027, 11:17:14 PM
+// Last updated: 1/1/2027, 11:17:38 PM
 1// The API isBadVersion is defined for you.
 2// bool isBadVersion(int version);
 3
@@ -8,7 +8,7 @@
 7        int st = 1;
 8        int end = n;
 9
-10        int ans = n;
+10        int ans = 1;
 11
 12        while(st <= end) {
 13            int mid = st + (end-st)/2;
